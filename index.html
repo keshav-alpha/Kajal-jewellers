@@ -35,20 +35,54 @@
         </div>
     </section>
 
-    
-<section class="categories" id="categories">
-    <h2>Our Collections</h2>
-    <p>Discover beautiful jewellery for every occasion.</p>
+    <!-- COLLECTION SECTION -->
 
-    <div class="category-list">
-        <div>💛<h3>Gold Jewellery</h3></div>
-        <div>🤍<h3>Silver Jewellery</h3></div>
-        <div>💍<h3>Rings</h3></div>
-        <div>✨<h3>Earrings</h3></div>
-        <div>📿<h3>Necklaces</h3></div>
-        <div>💎<h3>Bracelets</h3></div>
-    </div>
-</section>
+    <section class="categories" id="categories">
+        <h2>Our Collections</h2>
+        <p>Discover beautiful jewellery for every occasion.</p>
+
+        <div class="category-list">
+
+            <a href="#products" class="category-card"
+               onclick="displayProducts('Gold')">
+                <img src="images/gold.jpg" alt="Gold Jewellery">
+                <h3>Gold Jewellery</h3>
+            </a>
+
+            <a href="#products" class="category-card"
+               onclick="displayProducts('Silver')">
+                <img src="images/silver.jpg" alt="Silver Jewellery">
+                <h3>Silver Jewellery</h3>
+            </a>
+
+            <a href="#products" class="category-card"
+               onclick="displayProducts('Rings')">
+                <img src="images/rings.jpg" alt="Rings">
+                <h3>Rings</h3>
+            </a>
+
+            <a href="#products" class="category-card"
+               onclick="displayProducts('Earrings')">
+                <img src="images/earrings.jpg" alt="Earrings">
+                <h3>Earrings</h3>
+            </a>
+
+            <a href="#products" class="category-card"
+               onclick="displayProducts('Necklaces')">
+                <img src="images/necklaces.jpg" alt="Necklaces">
+                <h3>Necklaces</h3>
+            </a>
+
+            <a href="#products" class="category-card"
+               onclick="displayProducts('Bracelets')">
+                <img src="images/bracelets.jpg" alt="Bracelets">
+                <h3>Bracelets</h3>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
 
     <section class="products" id="products">
         <h2>Our Best Sellers</h2>
@@ -57,17 +91,25 @@
         <div class="product-grid" id="product-list"></div>
     </section>
 
+    <!-- SHOPPING CART -->
+
     <section class="cart-section" id="cart-section">
         <h2>Your Shopping Cart</h2>
+
         <div id="cart-items">Your cart is empty.</div>
+
         <h3>Total: ₹<span id="cart-total">0</span></h3>
+
         <button class="shop-btn" onclick="checkout()">
             Proceed to Checkout
         </button>
     </section>
 
+    <!-- ABOUT SECTION -->
+
     <section class="about" id="about">
         <h2>About Kajal Jewellers</h2>
+
         <p>
             Kajal Jewellers brings you an exclusive collection of
             elegant and stylish jewellery. Our goal is to make
@@ -75,15 +117,28 @@
             and exceptional quality.
         </p>
     </section>
-   
+
+    <!-- PRODUCT FILTERS -->
+
     <div class="filter-buttons">
-    <button onclick="displayProducts('All')">All Jewellery</button>
-    <button onclick="displayProducts('Gold')">Gold Jewellery</button>
-    <button onclick="displayProducts('Silver')">Silver Jewellery</button>
+        <button onclick="displayProducts('All')">
+            All Jewellery
+        </button>
+
+        <button onclick="displayProducts('Gold')">
+            Gold Jewellery
+        </button>
+
+        <button onclick="displayProducts('Silver')">
+            Silver Jewellery
+        </button>
     </div>
+
+    <!-- CONTACT SECTION -->
 
     <section class="contact" id="contact">
         <h2>Contact Us</h2>
+
         <p>Email: keshavsinghlap6207@gmail.com</p>
         <p>Phone: +91 6207205748</p>
         <p>Phone: +91 7766830275</p>
@@ -95,5 +150,6 @@
     </footer>
 
     <script src="script.js"></script>
+
 </body>
 </html>

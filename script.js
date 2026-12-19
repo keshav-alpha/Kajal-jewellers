@@ -4,6 +4,7 @@ const products = [
         id: 1,
         name: "Golden Necklace",
         category: "Gold",
+        type: "Necklaces",
         purity: "22K",
         price: 4999,
         image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600"
@@ -12,6 +13,7 @@ const products = [
         id: 2,
         name: "Diamond Ring",
         category: "Gold",
+        type: "Rings",
         purity: "18K",
         price: 2999,
         image: "https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600"
@@ -20,6 +22,7 @@ const products = [
         id: 3,
         name: "Gold Earrings",
         category: "Gold",
+        type: "Earrings",
         purity: "22K",
         price: 3999,
         image: "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=600"
@@ -28,6 +31,7 @@ const products = [
         id: 4,
         name: "Silver Bracelet",
         category: "Silver",
+        type: "Bracelets",
         purity: "925 Sterling Silver",
         price: 1499,
         image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600"
@@ -36,6 +40,7 @@ const products = [
         id: 5,
         name: "Silver Necklace",
         category: "Silver",
+        type: "Necklaces",
         purity: "925 Sterling Silver",
         price: 2499,
         image: "https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=600"
@@ -44,6 +49,7 @@ const products = [
         id: 6,
         name: "Silver Ring",
         category: "Silver",
+        type: "Rings",
         purity: "925 Sterling Silver",
         price: 999,
         image: "https://images.unsplash.com/photo-1603561596112-db1d9e0c8a1c?w=600"
@@ -54,12 +60,19 @@ let cart = [];
 
 const productList = document.getElementById("product-list");
 
-function displayProducts(category = "All") {
+function displayProducts(filter = "All") {
     productList.innerHTML = "";
 
     const filteredProducts = products.filter(product =>
-        category === "All" || product.category === category
+        filter === "All" ||
+        product.category === filter ||
+        product.type === filter
     );
+
+    if (filteredProducts.length === 0) {
+        productList.innerHTML = "<p>No products available in this collection.</p>";
+        return;
+    }
 
     filteredProducts.forEach(product => {
         productList.innerHTML += `
